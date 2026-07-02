@@ -1,0 +1,65 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.local
+*.secret
+secrets/
+
+# Java and Maven build output
+target/
+build/
+dist/
+out/
+*.class
+*.war
+*.ear
+*.jar
+*.nar
+*.original
+dependency-reduced-pom.xml
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# Tomcat and local runtime
+work/
+logs/
+temp/
+tmp/
+*.log
+*.tmp
+*.bak
+*.pid
+
+# IDE/editor metadata
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Frontend tooling, coverage, caches
+node_modules/
+coverage/
+.cache/
+.parcel-cache/
+.eslintcache
+
+# Database dumps and generated local files
+*.bak
+*.bcp
+*.mdf
+*.ldf
+*.trn
+uploads/
+storage/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,8 @@
+# Backend Java, SQL Server, security filters, DAO layer
+/backend/src/main/java/ @Ram273825
+/database/ @Ram273825
+/backend/pom.xml @Ram273825
+
+# Frontend JSP, shared layout, static assets
+/backend/src/main/webapp/ @binh062117
+/frontend/ @binh062117
